@@ -110,3 +110,11 @@ Dự án đã được cấu hình sẵn file [`vercel.json`](./vercel.json) cho
 ## Architecture Overview
 
 Built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS** (`src/`, `vite.config.ts`, `tailwind.config.js`), configured for deployment on Vercel (`vercel.json`).
+
+## Local Setup & Verification
+
+```bash
+npm install
+npm run dev
+npm run build
+```
