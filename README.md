@@ -106,3 +106,15 @@ Dự án đã được cấu hình sẵn file [`vercel.json`](./vercel.json) cho
    - **Build Command:** `npm run build`
    - **Output Directory:** `dist`
 4. Nhấn **Deploy** — ứng dụng sẽ hoạt động ngay lập tức trên cả Desktop và Mobile mà không cần cấu hình Database hay Backend!
+
+## Architecture Overview
+
+Built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS** (`src/`, `vite.config.ts`, `tailwind.config.js`), configured for deployment on Vercel (`vercel.json`).
+
+## Local Setup & Verification
+
+```bash
+npm install
+npm run dev
+npm run build
+```
